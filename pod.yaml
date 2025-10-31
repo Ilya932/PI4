@@ -5,5 +5,6 @@ metadata:
 spec:
   containers:
   - name: python-container
-    image: mypythonapp:latest
+    image: testapp:latest
     imagePullPolicy: Never
+
